@@ -1,0 +1,29 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="16" fill="#0B1120" />
+    <defs>
+        <linearGradient id="cirvoFavMain" x1="10" y1="32" x2="52" y2="16" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#8B5CF6" />
+            <stop offset="52%" stop-color="#2563EB" />
+            <stop offset="100%" stop-color="#22D3EE" />
+        </linearGradient>
+        <linearGradient id="cirvoFavFold" x1="14" y1="22" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#7C3AED" />
+            <stop offset="48%" stop-color="#2563EB" />
+            <stop offset="100%" stop-color="#22D3EE" />
+        </linearGradient>
+    </defs>
+    <path
+        d="M47 21C42.5 15.5 35.2 12.8 27.6 14.3C18.2 16.2 12 24.5 12 33.5C12 43.4 19.6 51.2 29.8 51.2C37.4 51.2 43.4 47.5 47.4 42"
+        stroke="url(#cirvoFavMain)"
+        stroke-width="9.5"
+        stroke-linecap="round"
+    />
+    <path
+        d="M45.5 19.8C39.6 14 29.5 13.8 22.4 19.4C15.6 24.8 14.3 34.8 19.2 42.2C24.2 49.8 35 52 43.6 46.4C45.5 45.2 47 43.6 48.3 41.8"
+        stroke="url(#cirvoFavFold)"
+        stroke-width="7.5"
+        stroke-linecap="round"
+    />
+    <circle cx="16.4" cy="27.4" r="2.2" fill="#FFFFFF" />
+    <circle cx="46.4" cy="20.2" r="2.2" fill="#67E8F9" />
+</svg>
